@@ -1,0 +1,28 @@
+============================================================
+MNIST CNN Training Results
+============================================================
+
+Model Architecture: MNISTNet (2 Conv + 2 FC layers)
+Dataset: MNIST (60,000 train / 10,000 test)
+Optimizer: Adam (lr=0.001)
+Batch Size: 64
+Epochs: 10
+Training Time: 462.8 seconds
+Device: cuda
+
+Training Log:
+------------------------------------------------------------
+Epoch  1/10 | Train Loss: 0.2304 | Train Acc: 92.87% | Test Loss: 0.0486 | Test Acc: 98.44%
+Epoch  2/10 | Train Loss: 0.0939 | Train Acc: 97.24% | Test Loss: 0.0342 | Test Acc: 98.83%
+Epoch  3/10 | Train Loss: 0.0746 | Train Acc: 97.81% | Test Loss: 0.0264 | Test Acc: 99.15%
+Epoch  4/10 | Train Loss: 0.0621 | Train Acc: 98.14% | Test Loss: 0.0272 | Test Acc: 99.12%
+Epoch  5/10 | Train Loss: 0.0545 | Train Acc: 98.35% | Test Loss: 0.0238 | Test Acc: 99.14%
+Epoch  6/10 | Train Loss: 0.0467 | Train Acc: 98.52% | Test Loss: 0.0275 | Test Acc: 99.13%
+Epoch  7/10 | Train Loss: 0.0458 | Train Acc: 98.59% | Test Loss: 0.0312 | Test Acc: 99.06%
+Epoch  8/10 | Train Loss: 0.0397 | Train Acc: 98.78% | Test Loss: 0.0231 | Test Acc: 99.32%
+Epoch  9/10 | Train Loss: 0.0369 | Train Acc: 98.86% | Test Loss: 0.0258 | Test Acc: 99.23%
+Epoch 10/10 | Train Loss: 0.0364 | Train Acc: 98.88% | Test Loss: 0.0229 | Test Acc: 99.34%
+------------------------------------------------------------
+
+Final Test Accuracy: 99.34%
+Final Test Loss: 0.0229
